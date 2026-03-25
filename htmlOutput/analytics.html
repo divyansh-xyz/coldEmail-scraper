@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Leadex Analytics | Command Center</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "error-container": "#93000a",
+              "on-tertiary-container": "#002b4c",
+              "primary": "#ffb4aa",
+              "on-primary-fixed": "#410001",
+              "inverse-surface": "#e5e2e1",
+              "surface-container-low": "#1c1b1b",
+              "on-background": "#e5e2e1",
+              "inverse-primary": "#c0000a",
+              "secondary": "#ffb4ab",
+              "primary-fixed": "#ffdad5",
+              "on-error-container": "#ffdad6",
+              "primary-container": "#ff5545",
+              "on-tertiary-fixed-variant": "#00497b",
+              "on-error": "#690005",
+              "inverse-on-surface": "#313030",
+              "surface-variant": "#353534",
+              "tertiary-container": "#3395e9",
+              "on-tertiary": "#003257",
+              "on-primary-fixed-variant": "#930005",
+              "error": "#ffb4ab",
+              "on-primary-container": "#5c0002",
+              "on-secondary": "#690004",
+              "outline-variant": "#5e3f3a",
+              "background": "#131313",
+              "surface-tint": "#ffb4aa",
+              "surface-bright": "#3a3939",
+              "on-secondary-container": "#ff9f93",
+              "surface-dim": "#131313",
+              "tertiary": "#9dcaff",
+              "on-surface-variant": "#e9bcb6",
+              "secondary-fixed-dim": "#ffb4ab",
+              "outline": "#af8782",
+              "surface-container-high": "#2a2a2a",
+              "primary-fixed-dim": "#ffb4aa",
+              "surface-container": "#201f1f",
+              "on-primary": "#690003",
+              "tertiary-fixed-dim": "#9dcaff",
+              "secondary-container": "#911614",
+              "on-secondary-fixed-variant": "#8e1312",
+              "surface": "#131313",
+              "secondary-fixed": "#ffdad5",
+              "surface-container-highest": "#353534",
+              "on-secondary-fixed": "#410002",
+              "tertiary-fixed": "#d1e4ff",
+              "on-tertiary-fixed": "#001d35",
+              "surface-container-lowest": "#0e0e0e",
+              "on-surface": "#e5e2e1"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #0E0E0E; color: #e5e2e1; }
+        .glass { background: rgba(42, 42, 42, 0.6); backdrop-filter: blur(20px); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .active-nav-glow { box-shadow: 0 0 15px rgba(244, 26, 26, 0.2); }
+        input::-webkit-calendar-picker-indicator { filter: invert(1); }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+<!-- SideNavBar (Shared Component JSON Source of Truth) -->
+<aside class="fixed left-0 top-0 h-full flex flex-col h-screen w-64 bg-[#0E0E0E] z-50">
+<div class="p-8">
+<h1 class="text-2xl font-black tracking-tighter text-white uppercase mb-1">LEADEX</h1>
+<p class="font-['Inter'] uppercase tracking-widest text-[10px] font-bold text-[#F41A1A]">OPERATOR_01</p>
+</div>
+<nav class="flex-1 px-4 space-y-2">
+<a class="flex items-center gap-3 p-3 rounded-lg font-['Inter'] font-medium tracking-tight text-sm text-[#A0A0A0] hover:text-white hover:bg-[#201F1F] transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+                Command Center
+            </a>
+<!-- Active Tab: Analytics -->
+<a class="flex items-center gap-3 p-3 rounded-lg font-['Inter'] font-medium tracking-tight text-sm text-white bg-[#2A2A2A] border-r-4 border-[#F41A1A] active-nav-glow" href="#">
+<span class="material-symbols-outlined" data-icon="monitoring">monitoring</span>
+                Analytics
+            </a>
+<a class="flex items-center gap-3 p-3 rounded-lg font-['Inter'] font-medium tracking-tight text-sm text-[#A0A0A0] hover:text-white hover:bg-[#201F1F] transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+                Campaigns
+            </a>
+<a class="flex items-center gap-3 p-3 rounded-lg font-['Inter'] font-medium tracking-tight text-sm text-[#A0A0A0] hover:text-white hover:bg-[#201F1F] transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+                Prospects
+            </a>
+<a class="flex items-center gap-3 p-3 rounded-lg font-['Inter'] font-medium tracking-tight text-sm text-[#A0A0A0] hover:text-white hover:bg-[#201F1F] transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                Settings
+            </a>
+</nav>
+<div class="p-4 border-t border-[#2A2A2A] space-y-2 mb-4">
+<button class="w-full bg-primary-container text-on-primary-container font-bold py-3 px-4 rounded-lg text-xs uppercase tracking-widest flex items-center justify-center gap-2 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                New Strike
+            </button>
+<div class="pt-4 space-y-1">
+<a class="flex items-center gap-3 p-2 text-[#A0A0A0] text-xs font-medium hover:text-white" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="help">help</span>
+                    Support
+                </a>
+<a class="flex items-center gap-3 p-2 text-[#A0A0A0] text-xs font-medium hover:text-white" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="sensors">sensors</span>
+                    System Status
+                </a>
+</div>
+</div>
+</aside>
+<!-- TopAppBar -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] z-40 flex justify-between items-center px-8 h-16 bg-[#0E0E0E]/80 backdrop-blur-xl">
+<div class="flex items-center gap-8">
+<span class="text-xl font-black text-white">Leadex Analytics</span>
+<nav class="hidden md:flex gap-6">
+<a class="font-['Inter'] uppercase tracking-widest text-xs font-bold text-[#A0A0A0] hover:text-white transition-opacity" href="#">Performance</a>
+<a class="font-['Inter'] uppercase tracking-widest text-xs font-bold text-[#F41A1A] border-b-2 border-[#F41A1A] pb-1" href="#">Pipeline</a>
+<a class="font-['Inter'] uppercase tracking-widest text-xs font-bold text-[#A0A0A0] hover:text-white transition-opacity" href="#">Deliverability</a>
+</nav>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative">
+<input class="bg-surface-container-low border-none rounded-lg px-4 py-2 text-[10px] tracking-widest uppercase font-bold text-on-surface-variant focus:ring-1 focus:ring-[#F41A1A]/30 w-64" placeholder="SEARCH_OPERATIONS..." type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-2 text-sm text-[#F41A1A]" data-icon="search">search</span>
+</div>
+<div class="flex gap-4 items-center">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-white" data-icon="notifications">notifications</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-white" data-icon="history">history</span>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest border border-outline-variant/20 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Commander profile portrait avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAItJROVFqV7Z1TivUIYwyXwVEOBgsGye4uc1hzg-cvu3soz8txfxQ0FhUw2sSDUB8vO81ivvKJJeVktUPprdtW23sUbPDw15c0n9UDQBBVG935tAgOHklxss_DqXHevbdr82ecP9kiK4KxweZ9CfMGStMB5liwdbWlM6lSq6yZlbnStazAOEB4v1uJkpWhSOLcN_zUdVkICDmOtFkROyNyl60qFLPIgx2gSV7B4kys-JRhra9KVfW87KA2jXfbQfL6I9YJn6QZLy2I"/>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 bg-gradient-to-r from-[#F41A1A]/20 to-transparent h-px w-full"></div>
+</header>
+<!-- Main Canvas -->
+<main class="ml-64 pt-24 px-8 pb-12 min-h-screen">
+<!-- Filter Controls -->
+<div class="flex flex-wrap items-center justify-between mb-10 gap-4">
+<div>
+<h2 class="text-3xl font-black text-white tracking-tighter uppercase">Operational Health</h2>
+<p class="text-on-surface-variant font-medium text-sm tracking-tight">Real-time engagement telemetry for active campaign vectors.</p>
+</div>
+<div class="flex gap-3">
+<div class="bg-surface-container px-4 py-2 rounded-lg border border-outline-variant/10 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#F41A1A]" data-icon="calendar_today">calendar_today</span>
+<select class="bg-transparent border-none text-[10px] font-bold tracking-widest uppercase text-white focus:ring-0 cursor-pointer">
+<option>LAST_24_HOURS</option>
+<option>LAST_7_DAYS</option>
+<option>MISSION_PERIOD</option>
+</select>
+</div>
+<div class="bg-surface-container px-4 py-2 rounded-lg border border-outline-variant/10 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#F41A1A]" data-icon="filter_list">filter_list</span>
+<select class="bg-transparent border-none text-[10px] font-bold tracking-widest uppercase text-white focus:ring-0 cursor-pointer">
+<option>ALL_CAMPAIGNS</option>
+<option>STRIKE_ALPHA</option>
+<option>OMEGA_OUTREACH</option>
+</select>
+</div>
+<button class="bg-surface-container-highest p-2 rounded-lg hover:bg-surface-bright transition-colors">
+<span class="material-symbols-outlined text-white" data-icon="download">download</span>
+</button>
+</div>
+</div>
+<!-- Bento Grid Visualizations -->
+<div class="grid grid-cols-12 gap-6 mb-8">
+<!-- Central Line Chart (Glass Card) -->
+<div class="col-span-12 lg:col-span-8 glass border border-[#2A2A2A] rounded-xl p-8 relative overflow-hidden group">
+<div class="flex justify-between items-start mb-12">
+<div>
+<h3 class="text-white font-bold text-xs uppercase tracking-widest mb-1">Engagement Vector Analysis</h3>
+<p class="text-on-surface-variant text-[10px] tracking-tight">OPEN_RATE VS REPLY_RATE (T-SERIES)</p>
+</div>
+<div class="flex gap-6">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-[#F41A1A]"></div>
+<span class="text-[10px] font-bold text-white uppercase tracking-tighter">Open Rate (42%)</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-white"></div>
+<span class="text-[10px] font-bold text-white uppercase tracking-tighter">Reply Rate (12%)</span>
+</div>
+</div>
+</div>
+<!-- Simulated Chart -->
+<div class="h-64 w-full relative">
+<!-- Grid Lines -->
+<div class="absolute inset-0 flex flex-col justify-between opacity-10">
+<div class="border-b border-white w-full"></div>
+<div class="border-b border-white w-full"></div>
+<div class="border-b border-white w-full"></div>
+<div class="border-b border-white w-full"></div>
+</div>
+<!-- Red Line SVG -->
+<svg class="absolute inset-0 w-full h-full drop-shadow-[0_0_8px_rgba(244,26,26,0.3)]" preserveaspectratio="none" viewbox="0 0 1000 200">
+<path d="M0,150 Q100,120 200,140 T400,80 T600,110 T800,40 T1000,60" fill="none" stroke="#F41A1A" stroke-width="3"></path>
+<path d="M0,150 Q100,120 200,140 T400,80 T600,110 T800,40 T1000,60 V200 H0 Z" fill="url(#gradRed)" opacity="0.1"></path>
+<defs>
+<lineargradient id="gradRed" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" style="stop-color:#F41A1A;stop-opacity:1"></stop>
+<stop offset="100%" style="stop-color:#F41A1A;stop-opacity:0"></stop>
+</lineargradient>
+</defs>
+</svg>
+<!-- White Line SVG -->
+<svg class="absolute inset-0 w-full h-full" preserveaspectratio="none" viewbox="0 0 1000 200">
+<path d="M0,180 Q150,170 300,185 T500,150 T750,165 T1000,130" fill="none" stroke="white" stroke-dasharray="4 4" stroke-width="2"></path>
+</svg>
+</div>
+<div class="flex justify-between mt-4 text-[9px] font-black text-on-surface-variant tracking-widest uppercase">
+<span>06:00</span>
+<span>10:00</span>
+<span>14:00</span>
+<span>18:00</span>
+<span>22:00</span>
+<span>02:00</span>
+</div>
+</div>
+<!-- Dial Meters Sidebar -->
+<div class="col-span-12 lg:col-span-4 flex flex-col gap-6">
+<!-- Bounce Rate Meter -->
+<div class="glass border border-[#2A2A2A] rounded-xl p-6 flex flex-col justify-between h-1/2 group">
+<div class="flex justify-between items-start">
+<h3 class="text-white font-bold text-xs uppercase tracking-widest">Bounce Telemetry</h3>
+<span class="material-symbols-outlined text-[#F41A1A] text-lg animate-pulse" data-icon="warning">warning</span>
+</div>
+<div class="flex items-end justify-between">
+<div>
+<span class="text-4xl font-black text-white">0.82<span class="text-lg font-medium opacity-50">%</span></span>
+<p class="text-[10px] text-green-500 font-bold uppercase tracking-widest mt-1">Status: SECURE</p>
+</div>
+<div class="relative w-16 h-16">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-surface-container-highest" cx="32" cy="32" fill="transparent" r="28" stroke="currentColor" stroke-width="4"></circle>
+<circle class="text-[#F41A1A]" cx="32" cy="32" fill="transparent" r="28" stroke="currentColor" stroke-dasharray="175" stroke-dashoffset="150" stroke-width="4"></circle>
+</svg>
+<span class="absolute inset-0 flex items-center justify-center text-[10px] font-black text-white">LVL1</span>
+</div>
+</div>
+</div>
+<!-- Click Through Meter -->
+<div class="glass border border-[#2A2A2A] rounded-xl p-6 flex flex-col justify-between h-1/2 group">
+<div class="flex justify-between items-start">
+<h3 class="text-white font-bold text-xs uppercase tracking-widest">Link Engagement</h3>
+<span class="material-symbols-outlined text-white text-lg" data-icon="ads_click">ads_click</span>
+</div>
+<div class="flex items-end justify-between">
+<div>
+<span class="text-4xl font-black text-white">4.12<span class="text-lg font-medium opacity-50">%</span></span>
+<p class="text-[10px] text-on-surface-variant font-bold uppercase tracking-widest mt-1">2,104 TOTAL_CLICKS</p>
+</div>
+<div class="flex gap-1 h-12 items-end">
+<div class="w-2 h-[40%] bg-surface-container-highest"></div>
+<div class="w-2 h-[60%] bg-surface-container-highest"></div>
+<div class="w-2 h-[90%] bg-white"></div>
+<div class="w-2 h-[75%] bg-surface-container-highest"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Performance Table -->
+<div class="glass border border-[#2A2A2A] rounded-xl overflow-hidden">
+<div class="px-8 py-6 border-b border-[#2A2A2A] flex justify-between items-center bg-[#151515]">
+<h3 class="text-white font-black text-xs uppercase tracking-widest">Strike Operation Breakdown</h3>
+<div class="flex gap-4">
+<span class="text-[10px] font-bold text-on-surface-variant uppercase bg-surface-container px-2 py-1 rounded">SORT: VOLUME_DESC</span>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead class="bg-[#0E0E0E]">
+<tr>
+<th class="px-8 py-4 text-[10px] font-black text-on-surface-variant uppercase tracking-widest">Campaign Name</th>
+<th class="px-8 py-4 text-[10px] font-black text-on-surface-variant uppercase tracking-widest">Sent</th>
+<th class="px-8 py-4 text-[10px] font-black text-on-surface-variant uppercase tracking-widest">Opened</th>
+<th class="px-8 py-4 text-[10px] font-black text-on-surface-variant uppercase tracking-widest">Replied</th>
+<th class="px-8 py-4 text-[10px] font-black text-on-surface-variant uppercase tracking-widest">Conversion %</th>
+<th class="px-8 py-4 text-[10px] font-black text-on-surface-variant uppercase tracking-widest">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-[#2A2A2A]">
+<tr class="hover:bg-[#201F1F] transition-colors group">
+<td class="px-8 py-5">
+<div class="flex flex-col">
+<span class="text-sm font-bold text-white group-hover:text-[#F41A1A] transition-colors">STRIKE_ALPHA_Q4</span>
+<span class="text-[9px] text-on-surface-variant uppercase font-mono">ID: 9942-AX</span>
+</div>
+</td>
+<td class="px-8 py-5 text-sm font-medium text-white tabular-nums">12,402</td>
+<td class="px-8 py-5 text-sm font-medium text-white tabular-nums">5,210 <span class="text-[10px] text-on-surface-variant ml-1">(42%)</span></td>
+<td class="px-8 py-5 text-sm font-medium text-white tabular-nums">1,401 <span class="text-[10px] text-on-surface-variant ml-1">(11%)</span></td>
+<td class="px-8 py-5">
+<div class="flex items-center gap-2">
+<div class="w-16 h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="bg-[#F41A1A] h-full w-[65%]"></div>
+</div>
+<span class="text-xs font-black text-white">8.2%</span>
+</div>
+</td>
+<td class="px-8 py-5">
+<span class="px-2 py-1 rounded text-[9px] font-black bg-secondary-container/20 text-on-secondary-container border border-secondary-container uppercase">Active</span>
+</td>
+</tr>
+<tr class="hover:bg-[#201F1F] transition-colors group">
+<td class="px-8 py-5">
+<div class="flex flex-col">
+<span class="text-sm font-bold text-white group-hover:text-[#F41A1A] transition-colors">OMEGA_RETARGET_V2</span>
+<span class="text-[9px] text-on-surface-variant uppercase font-mono">ID: 8821-BC</span>
+</div>
+</td>
+<td class="px-8 py-5 text-sm font-medium text-white tabular-nums">8,100</td>
+<td class="px-8 py-5 text-sm font-medium text-white tabular-nums">3,142 <span class="text-[10px] text-on-surface-variant ml-1">(38%)</span></td>
+<td class="px-8 py-5 text-sm font-medium text-white tabular-nums">982 <span class="text-[10px] text-on-surface-variant ml-1">(12%)</span></td>
+<td class="px-8 py-5">
+<div class="flex items-center gap-2">
+<div class="w-16 h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="bg-[#F41A1A] h-full w-[45%]"></div>
+</div>
+<span class="text-xs font-black text-white">5.1%</span>
+</div>
+</td>
+<td class="px-8 py-5">
+<span class="px-2 py-1 rounded text-[9px] font-black bg-[#2A2A2A] text-on-surface-variant border border-outline-variant/30 uppercase">Paused</span>
+</td>
+</tr>
+<tr class="hover:bg-[#201F1F] transition-colors group">
+<td class="px-8 py-5">
+<div class="flex flex-col">
+<span class="text-sm font-bold text-white group-hover:text-[#F41A1A] transition-colors">PHOENIX_REACH_ENTERPRISE</span>
+<span class="text-[9px] text-on-surface-variant uppercase font-mono">ID: 1045-KL</span>
+</div>
+</td>
+<td class="px-8 py-5 text-sm font-medium text-white tabular-nums">24,510</td>
+<td class="px-8 py-5 text-sm font-medium text-white tabular-nums">14,201 <span class="text-[10px] text-on-surface-variant ml-1">(57%)</span></td>
+<td class="px-8 py-5 text-sm font-medium text-white tabular-nums">3,412 <span class="text-[10px] text-on-surface-variant ml-1">(14%)</span></td>
+<td class="px-8 py-5">
+<div class="flex items-center gap-2">
+<div class="w-16 h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="bg-[#F41A1A] h-full w-[90%]"></div>
+</div>
+<span class="text-xs font-black text-white">12.8%</span>
+</div>
+</td>
+<td class="px-8 py-5">
+<span class="px-2 py-1 rounded text-[9px] font-black bg-secondary-container/20 text-on-secondary-container border border-secondary-container uppercase">Active</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="px-8 py-4 border-t border-[#2A2A2A] flex items-center justify-between text-[10px] font-black text-on-surface-variant uppercase tracking-widest">
+<span>Showing 1-10 of 42 operations</span>
+<div class="flex gap-2">
+<button class="px-3 py-1 bg-surface-container rounded hover:text-white transition-colors">Previous</button>
+<button class="px-3 py-1 bg-[#F41A1A] text-white rounded">Next</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Floating Global Metrics Overlay (Tactical HUD) -->
+<div class="fixed bottom-6 right-8 glass border border-[#F41A1A]/30 rounded-xl p-4 flex gap-8 items-center z-50 shadow-2xl">
+<div class="flex flex-col">
+<span class="text-[8px] font-black text-on-surface-variant tracking-[0.2em] uppercase">SYSTEM_LOAD</span>
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-green-500 shadow-[0_0_8px_#22c55e]"></div>
+<span class="text-xs font-black text-white">OPTIMAL</span>
+</div>
+</div>
+<div class="h-8 w-px bg-outline-variant/30"></div>
+<div class="flex flex-col">
+<span class="text-[8px] font-black text-on-surface-variant tracking-[0.2em] uppercase">MAIL_DELIVERY</span>
+<span class="text-xs font-black text-white">99.98<span class="opacity-50">%</span></span>
+</div>
+<div class="h-8 w-px bg-outline-variant/30"></div>
+<div class="flex flex-col">
+<span class="text-[8px] font-black text-[#F41A1A] tracking-[0.2em] uppercase">THREAT_LEVEL</span>
+<span class="text-xs font-black text-white">ALPHA_1</span>
+</div>
+</div>
+</body></html>

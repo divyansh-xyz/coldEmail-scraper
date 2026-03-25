@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Leadex | Profile Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "on-primary": "#690003",
+                "error": "#ffb4ab",
+                "surface-variant": "#353534",
+                "primary-fixed-dim": "#ffb4aa",
+                "on-secondary": "#303030",
+                "background": "#050505",
+                "surface-container": "#201f1f",
+                "secondary-container": "#474746",
+                "on-error": "#690005",
+                "secondary-fixed-dim": "#c8c6c5",
+                "surface": "#050505",
+                "surface-bright": "#3a3939",
+                "on-error-container": "#ffdad6",
+                "on-secondary-fixed-variant": "#474746",
+                "error-container": "#93000a",
+                "outline": "#af8782",
+                "tertiary-container": "#929090",
+                "tertiary-fixed-dim": "#c8c6c5",
+                "tertiary-fixed": "#e4e2e1",
+                "primary-fixed": "#ffdad5",
+                "inverse-surface": "#e5e2e1",
+                "on-secondary-container": "#b7b5b4",
+                "inverse-primary": "#c0000a",
+                "surface-container-low": "#1c1b1b",
+                "secondary": "#c8c6c5",
+                "primary-container": "#ff5545",
+                "on-tertiary-fixed": "#1b1c1c",
+                "on-primary-container": "#5c0002",
+                "surface-container-lowest": "#0e0e0e",
+                "surface-tint": "#ffb4aa",
+                "inverse-on-surface": "#313030",
+                "on-surface-variant": "#e9bcb6",
+                "surface-container-highest": "#353534",
+                "on-tertiary-container": "#2a2a2a",
+                "surface-dim": "#050505",
+                "on-tertiary": "#303030",
+                "secondary-fixed": "#e5e2e1",
+                "on-background": "#e5e2e1",
+                "on-surface": "#e5e2e1",
+                "surface-container-high": "#2a2a2a",
+                "on-primary-fixed": "#410001",
+                "on-primary-fixed-variant": "#930005",
+                "primary": "#F41A1A",
+                "tertiary": "#c8c6c5",
+                "outline-variant": "#5e3f3a",
+                "on-secondary-fixed": "#1b1b1c",
+                "on-tertiary-fixed-variant": "#474746"
+              },
+              fontFamily: {
+                "headline": ["Inter"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .tonal-shift {
+            background: linear-gradient(180deg, rgba(14, 14, 14, 1) 0%, rgba(5, 5, 5, 1) 100%);
+        }
+        .glass-card {
+            background: rgba(53, 53, 52, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .kinetic-glow:hover {
+            box-shadow: 0 0 15px rgba(244, 26, 26, 0.4);
+        }
+        input:focus {
+            box-shadow: 0 0 0 2px rgba(244, 26, 26, 0.3);
+            outline: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary selection:text-white">
+<!-- Shared SideNavBar -->
+<aside class="fixed left-0 top-0 h-full w-64 border-r border-white/15 bg-[#050505] flex flex-col z-50">
+<div class="p-8 flex items-center gap-3">
+<div class="w-8 h-8 bg-primary rounded-sm flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-xl" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<div>
+<h1 class="text-2xl font-black tracking-tighter text-white">Leadex</h1>
+<p class="font-['Inter'] text-[10px] text-[#A3A3A3] uppercase tracking-[0.05em]">Cold Email SaaS</p>
+</div>
+</div>
+<nav class="flex-1 px-4 space-y-2 mt-4">
+<a class="flex items-center gap-4 px-4 py-3 text-[#A3A3A3] hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="dashboard">dashboard</span>
+<span class="font-['Inter'] text-sm uppercase tracking-[0.05em]">Dashboard</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#A3A3A3] hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="send">send</span>
+<span class="font-['Inter'] text-sm uppercase tracking-[0.05em]">Campaigns</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#A3A3A3] hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="group">group</span>
+<span class="font-['Inter'] text-sm uppercase tracking-[0.05em]">Leads</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#A3A3A3] hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="leaderboard">leaderboard</span>
+<span class="font-['Inter'] text-sm uppercase tracking-[0.05em]">Analytics</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#F41A1A] font-bold border-r-2 border-[#F41A1A] bg-white/5 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="font-['Inter'] text-sm uppercase tracking-[0.05em]">Settings</span>
+</a>
+</nav>
+<div class="p-8 space-y-6">
+<button class="w-full py-3 px-4 bg-gradient-to-br from-[#F41A1A] to-[#FF5545] text-white rounded-full font-bold text-xs uppercase tracking-widest kinetic-glow transition-all active:scale-95">
+                Launch Campaign
+            </button>
+<div class="space-y-3">
+<a class="flex items-center gap-3 text-[#A3A3A3] hover:text-white text-xs uppercase tracking-tighter transition-colors" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="help">help</span> Support
+                </a>
+<a class="flex items-center gap-3 text-[#A3A3A3] hover:text-white text-xs uppercase tracking-tighter transition-colors" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="description">description</span> Documentation
+                </a>
+</div>
+</div>
+</aside>
+<!-- Shared TopNavBar -->
+<header class="flex justify-between items-center w-full px-8 py-4 ml-64 max-w-[calc(100%-16rem)] border-b border-white/10 bg-[#0E0E0E]/60 backdrop-blur-xl sticky top-0 z-40">
+<div class="flex items-center gap-8">
+<h2 class="text-xl font-black text-white tracking-tight">Leadex</h2>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-[#F41A1A] border-b-2 border-[#F41A1A] pb-1 font-['Inter'] text-sm font-medium tracking-tight" href="#">Profile</a>
+<a class="text-[#A3A3A3] hover:text-white font-['Inter'] text-sm font-medium tracking-tight transition-opacity" href="#">Security</a>
+<a class="text-[#A3A3A3] hover:text-white font-['Inter'] text-sm font-medium tracking-tight transition-opacity" href="#">Billing</a>
+<a class="text-[#A3A3A3] hover:text-white font-['Inter'] text-sm font-medium tracking-tight transition-opacity" href="#">API</a>
+</nav>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-4 text-[#A3A3A3]">
+<span class="material-symbols-outlined cursor-pointer hover:text-white transition-colors" data-icon="notifications">notifications</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-white transition-colors" data-icon="settings">settings</span>
+</div>
+<button class="bg-white/5 border border-white/10 px-4 py-2 rounded-full text-xs font-bold text-white uppercase tracking-wider hover:bg-white/10 transition-all active:scale-95">
+                Upgrade Plan
+            </button>
+<img alt="User Avatar" class="w-10 h-10 rounded-full border border-primary/30 object-cover" data-alt="Close up portrait of professional user avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy8gvDz81lfstt1KjXSgA9v7DzqR3Bw61g8jDzxDuIOwOeNOCVL5p_96yR8cbg2PsSPEIJMJg_jjDbvixKq7zB07ETFtCQEljxLnFBBqQ1eSotHyxOzF7NRK8qpOCOnsUMhbFpeCAa05PNzNTtZc9yTkbaRoDcG-qn0CMxnfnC9NI22LzeQsz2x_9bNIuez40yJBY8iDXbDkf2lGk7_eFXDHv4_raHsyvV6CYthieSN8F7174DEu6WjjCQVwBuIjxVZj4N0zX8n6A_"/>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="ml-64 p-10 max-w-6xl space-y-10">
+<!-- Profile Header Section -->
+<section class="flex flex-col md:flex-row items-center justify-between gap-8 bg-[#121212] p-8 rounded-[1rem] border border-white/5 shadow-2xl">
+<div class="flex items-center gap-8">
+<div class="relative">
+<img alt="User Avatar Large" class="w-32 h-32 rounded-full border-2 border-primary object-cover" data-alt="High resolution professional portrait of user" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnlTY4mZ2kqIQGnePJO-Oz4yLLaoSjqJODE20b4eE2-NL5bCQoOlVjWG8m8DLOth8auiFwY56OYsZDz4JsfFlUkc0I9d7o_rGB0kHZfSHUu70k1Iepn89zJS2hpNtmxYSoI3JzcAfUrDYn981ojNhO2OEQ-wiQvB8PNqVnkZXUUCKQ3yD3i83qa1eh5SjDPqX6YCcLPD2osteI6dl7KP6y6ry3sAHYVYvaO9uJdfnV2sDHrAi89yxOONnN7uGtUWR2tx3d1GxKB9uv"/>
+<div class="absolute bottom-1 right-1 bg-primary p-1.5 rounded-full border-4 border-[#121212]">
+<span class="material-symbols-outlined text-white text-xs" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="space-y-1">
+<h3 class="text-3xl font-black text-white tracking-tight">Marcus Thorne</h3>
+<p class="text-secondary text-lg">marcus.thorne@leadex.io</p>
+<div class="flex items-center gap-2 pt-2">
+<span class="bg-primary/10 text-primary text-[10px] px-2 py-0.5 rounded-full font-bold uppercase tracking-widest border border-primary/20 flex items-center gap-1">
+<span class="w-1.5 h-1.5 bg-primary rounded-full animate-pulse"></span> Account Verified
+                        </span>
+</div>
+</div>
+</div>
+<button class="px-6 py-3 border border-white/15 text-white font-bold text-xs uppercase tracking-widest rounded-full hover:bg-white/5 transition-all">
+                View Public Profile
+            </button>
+</section>
+<!-- Bento Grid Layout for Settings -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<!-- Account Details -->
+<div class="glass-card p-8 rounded-[1rem] border border-white/10 flex flex-col space-y-6">
+<div class="flex items-center gap-3">
+<div class="w-1.5 h-6 bg-primary"></div>
+<h4 class="text-white font-black text-lg uppercase tracking-wider">Account Details</h4>
+</div>
+<div class="space-y-5">
+<div class="space-y-2">
+<label class="block text-[#A3A3A3] text-[10px] font-bold uppercase tracking-widest px-1">Full Name</label>
+<input class="w-full bg-[#121212] border border-[#2A2A2A] rounded-lg px-4 py-3 text-white focus:border-primary transition-all" type="text" value="Marcus Thorne"/>
+</div>
+<div class="space-y-2">
+<label class="block text-[#A3A3A3] text-[10px] font-bold uppercase tracking-widest px-1">Job Title</label>
+<input class="w-full bg-[#121212] border border-[#2A2A2A] rounded-lg px-4 py-3 text-white focus:border-primary transition-all" type="text" value="Growth Operator"/>
+</div>
+<div class="pt-4">
+<button class="w-full py-3 bg-white/5 border border-white/10 text-white rounded-lg font-bold text-xs uppercase tracking-widest hover:bg-white/10 transition-all">
+                            Save Changes
+                        </button>
+</div>
+</div>
+</div>
+<!-- API Key Management -->
+<div class="glass-card p-8 rounded-[1rem] border border-white/10 flex flex-col space-y-6">
+<div class="flex items-center gap-3">
+<div class="w-1.5 h-6 bg-primary"></div>
+<h4 class="text-white font-black text-lg uppercase tracking-wider">API Integration</h4>
+</div>
+<div class="space-y-4">
+<div class="p-4 bg-[#121212] border border-[#2A2A2A] rounded-lg flex items-center justify-between group">
+<div class="space-y-1">
+<span class="text-[10px] text-[#A3A3A3] font-bold uppercase tracking-widest">Public Key</span>
+<div class="text-white font-mono text-sm tracking-wider">LX_LIVE_8372...921</div>
+</div>
+<button class="text-[#A3A3A3] hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="content_copy">content_copy</span>
+</button>
+</div>
+<div class="p-4 bg-[#121212] border border-[#2A2A2A] rounded-lg flex items-center justify-between group">
+<div class="space-y-1">
+<span class="text-[10px] text-[#A3A3A3] font-bold uppercase tracking-widest">Secret Key</span>
+<div class="text-white font-mono text-sm tracking-wider">••••••••••••••••••••••</div>
+</div>
+<button class="text-[#A3A3A3] hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+</div>
+<p class="text-[10px] text-[#A3A3A3] italic opacity-60">Never share your secret key in public repositories.</p>
+</div>
+</div>
+<!-- Billing Status -->
+<div class="glass-card p-8 rounded-[1rem] border border-white/10 flex flex-col space-y-6 lg:col-span-1">
+<div class="flex items-center gap-3">
+<div class="w-1.5 h-6 bg-primary"></div>
+<h4 class="text-white font-black text-lg uppercase tracking-wider">Billing Status</h4>
+</div>
+<div class="flex items-start justify-between bg-primary/5 p-6 rounded-lg border border-primary/20">
+<div>
+<span class="text-[10px] text-primary font-black uppercase tracking-[0.2em]">Current Tier</span>
+<h5 class="text-white text-3xl font-black mt-1">Enterprise</h5>
+<p class="text-secondary text-sm mt-2">Next renewal: Oct 12, 2023</p>
+</div>
+<div class="text-right">
+<h5 class="text-white text-3xl font-black">$499<span class="text-sm font-medium text-secondary">/mo</span></h5>
+<button class="mt-4 px-6 py-2 bg-gradient-to-br from-[#F41A1A] to-[#FF5545] text-white rounded-full font-bold text-xs uppercase tracking-widest kinetic-glow transition-all">
+                            Upgrade Plan
+                        </button>
+</div>
+</div>
+<div class="space-y-4">
+<h6 class="text-[#A3A3A3] text-[10px] font-bold uppercase tracking-widest">Recent Invoices</h6>
+<div class="space-y-2">
+<div class="flex items-center justify-between py-2 border-b border-white/5">
+<span class="text-white text-sm">INV-2023-09</span>
+<div class="flex items-center gap-4">
+<span class="text-[#A3A3A3] text-sm">Sep 12, 2023</span>
+<span class="material-symbols-outlined text-sm text-[#A3A3A3] hover:text-white cursor-pointer" data-icon="download">download</span>
+</div>
+</div>
+<div class="flex items-center justify-between py-2 border-b border-white/5">
+<span class="text-white text-sm">INV-2023-08</span>
+<div class="flex items-center gap-4">
+<span class="text-[#A3A3A3] text-sm">Aug 12, 2023</span>
+<span class="material-symbols-outlined text-sm text-[#A3A3A3] hover:text-white cursor-pointer" data-icon="download">download</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Danger Zone -->
+<div class="glass-card p-8 rounded-[1rem] border border-primary/10 flex flex-col space-y-6 lg:col-span-1">
+<div class="flex items-center gap-3">
+<div class="w-1.5 h-6 bg-primary"></div>
+<h4 class="text-white font-black text-lg uppercase tracking-wider">Danger Zone</h4>
+</div>
+<div class="space-y-4">
+<div class="p-6 bg-[#0E0E0E] border border-white/5 rounded-lg flex items-center justify-between">
+<div>
+<h6 class="text-white font-bold text-sm">Security Lockdown</h6>
+<p class="text-secondary text-xs">Terminate all current active sessions across all devices.</p>
+</div>
+<button class="px-4 py-2 border border-primary/40 text-primary text-[10px] font-black uppercase tracking-widest rounded hover:bg-primary/10 transition-all">
+                            Log out all
+                        </button>
+</div>
+<div class="p-6 bg-[#0E0E0E] border border-primary/20 rounded-lg flex items-center justify-between">
+<div>
+<h6 class="text-primary font-bold text-sm">Delete Account</h6>
+<p class="text-secondary text-xs">Permanently remove all campaign data and lead lists.</p>
+</div>
+<button class="text-primary/60 hover:text-primary transition-colors font-bold text-[10px] uppercase tracking-widest border-b border-primary/20 hover:border-primary">
+                            Delete Account
+                        </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Signature -->
+<footer class="pt-10 border-t border-white/5 flex justify-between items-center text-[#A3A3A3] text-[10px] font-bold uppercase tracking-[0.2em]">
+<div>Leadex Operations v2.4.0</div>
+<div class="flex gap-6">
+<a class="hover:text-white" href="#">Privacy Protocol</a>
+<a class="hover:text-white" href="#">Service Terms</a>
+<a class="hover:text-white text-primary" href="#">System: Online</a>
+</div>
+</footer>
+</main>
+</body></html>

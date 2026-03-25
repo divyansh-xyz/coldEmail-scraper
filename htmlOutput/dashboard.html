@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LEADEX | Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-container": "#ff9f93",
+              "surface-bright": "#3a3939",
+              "on-tertiary-fixed": "#001d35",
+              "secondary": "#ffb4ab",
+              "on-secondary-fixed-variant": "#8e1312",
+              "surface-tint": "#ffb4aa",
+              "background": "#050505",
+              "secondary-container": "#911614",
+              "on-error": "#690005",
+              "surface-container-high": "#1E1E1E",
+              "surface-container-lowest": "#050505",
+              "on-secondary": "#690004",
+              "surface": "#131313",
+              "tertiary-fixed": "#d1e4ff",
+              "surface-container-highest": "#2A2A2A",
+              "tertiary-container": "#3395e9",
+              "surface-variant": "#353534",
+              "error": "#ffb4ab",
+              "on-tertiary-container": "#002b4c",
+              "on-primary-container": "#5c0002",
+              "surface-container-low": "#131313",
+              "on-tertiary-fixed-variant": "#00497b",
+              "surface-container": "#201f1f",
+              "primary": "#F41A1A",
+              "inverse-surface": "#e5e2e1",
+              "inverse-primary": "#c0000a",
+              "error-container": "#93000a",
+              "primary-fixed": "#ffdad5",
+              "outline": "#af8782",
+              "on-tertiary": "#003257",
+              "on-surface-variant": "#A3A3A3",
+              "primary-container": "#F41A1A",
+              "on-primary": "#FFFFFF",
+              "tertiary-fixed-dim": "#9dcaff",
+              "outline-variant": "#2A2A2A",
+              "secondary-fixed": "#ffdad5",
+              "on-surface": "#FFFFFF",
+              "inverse-on-surface": "#313030",
+              "surface-dim": "#050505",
+              "secondary-fixed-dim": "#ffb4ab",
+              "on-secondary-fixed": "#410002",
+              "on-primary-fixed": "#410001",
+              "primary-fixed-dim": "#ffb4aa",
+              "on-primary-fixed-variant": "#930005",
+              "on-error-container": "#ffdad6",
+              "on-background": "#FFFFFF",
+              "tertiary": "#9dcaff"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body selection:bg-primary selection:text-white overflow-hidden">
+<!-- SideNavBar -->
+<aside class="h-screen w-64 fixed left-0 top-0 border-r border-outline-variant bg-[#050505] flex flex-col p-6 gap-8 z-50">
+<div class="flex flex-col gap-1">
+<span class="text-2xl font-black tracking-tighter text-primary">LEADEX</span>
+<span class="font-['Inter'] font-bold tracking-tight text-[10px] uppercase text-on-surface-variant">Precision Scraper</span>
+</div>
+<nav class="flex flex-col gap-2">
+<!-- Dashboard Active -->
+<a class="flex items-center gap-3 px-4 py-3 bg-[#1E1E1E] text-primary rounded-full shadow-[0_0_15px_rgba(244,26,26,0.3)] transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Inter'] font-bold tracking-tight text-sm uppercase">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#A3A3A3] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="Troubleshoot">troubleshoot</span>
+<span class="font-['Inter'] font-bold tracking-tight text-sm uppercase">Scraper</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#A3A3A3] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+<span class="font-['Inter'] font-bold tracking-tight text-sm uppercase">Templates</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#A3A3A3] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="bar_chart">bar_chart</span>
+<span class="font-['Inter'] font-bold tracking-tight text-sm uppercase">Analytics</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#A3A3A3] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Inter'] font-bold tracking-tight text-sm uppercase">Settings</span>
+</a>
+</nav>
+<div class="mt-auto pt-6">
+<div class="bg-surface-container-high rounded-2xl p-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container/20 flex items-center justify-center border border-primary/20">
+<span class="material-symbols-outlined text-primary" data-icon="bolt">bolt</span>
+</div>
+<div>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Pro Plan</p>
+<p class="text-xs text-white font-bold">Unlimited Scrapes</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- TopNavBar -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] h-16 z-40 bg-[#131313]/60 backdrop-blur-xl flex justify-between items-center px-8">
+<div class="flex items-center bg-surface-container-lowest px-4 py-2 rounded-full border border-outline-variant/30 focus-within:ring-1 focus-within:ring-primary w-96">
+<span class="material-symbols-outlined text-on-surface-variant text-sm mr-2" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full placeholder-[#5E3F3A]" placeholder="Search campaign data..." type="text"/>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-[#A3A3A3] hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="text-[#A3A3A3] hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+</button>
+<div class="flex items-center gap-3 pl-4 border-l border-outline-variant/30">
+<div class="text-right">
+<p class="text-xs font-bold text-white">Alex Volkov</p>
+<p class="text-[10px] text-primary uppercase font-bold tracking-tighter">Growth Lead</p>
+</div>
+<img alt="User Profile Avatar" class="w-8 h-8 rounded-full border border-primary/40" data-alt="User profile photo of a tech executive" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOzgmyXEYwSWHFs97_QlLXz3b19XClt_fXvoptjpfRaVVd-Q27rfByD0TbHOiQPenez1Gi6W00AkpKp1DVp-vF_jtxm3yFZYdBGoiF3eozbuG7xIfrwKbTz2LPwr8jwf5-fZ_A7MJ1x3lBcDPzfv2ROGi8d0BTMcKvBOegOYgUhcOmYZ-e9aizwwR07OQodn_QV6gl7KISg0S_MSZBpvTQZYA20iCAFxKBf4N_1HPIbrNCLhqbAakw8DesxyhO-dUQumaOMVRs36Ju"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="ml-64 pt-24 px-12 pb-12 min-h-screen">
+<!-- Header Section -->
+<div class="mb-12">
+<h1 class="font-headline font-extrabold text-5xl tracking-[-0.05em] mb-2 uppercase">Command Center</h1>
+<p class="text-on-surface-variant max-w-2xl font-medium">Real-time intelligence and campaign execution monitoring. Kinetic data acquisition in progress.</p>
+</div>
+<!-- Metrics Row -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<!-- Metric 1 -->
+<div class="bg-surface-container-high kinetic-blur rounded-DEFAULT p-8 border border-outline-variant flex flex-col gap-4 relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full blur-3xl -mr-16 -mt-16 group-hover:bg-primary/10 transition-all"></div>
+<div class="flex justify-between items-start">
+<span class="text-[11px] uppercase tracking-[0.2em] font-bold text-on-surface-variant">Total Scrapes</span>
+<div class="flex items-center text-primary text-xs font-bold bg-primary/10 px-2 py-1 rounded-full">
+<span class="material-symbols-outlined text-[14px] mr-1" data-icon="trending_up">trending_up</span>
+                        14%
+                    </div>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="text-4xl font-extrabold text-white tracking-tighter">12,482</span>
+<span class="text-[10px] text-[#5E3F3A] font-bold uppercase tracking-widest">Leads</span>
+</div>
+</div>
+<!-- Metric 2 -->
+<div class="bg-surface-container-high kinetic-blur rounded-DEFAULT p-8 border border-outline-variant flex flex-col gap-4 relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full blur-3xl -mr-16 -mt-16 group-hover:bg-primary/10 transition-all"></div>
+<div class="flex justify-between items-start">
+<span class="text-[11px] uppercase tracking-[0.2em] font-bold text-on-surface-variant">Emails Drafted</span>
+<div class="flex items-center text-primary text-xs font-bold bg-primary/10 px-2 py-1 rounded-full">
+<span class="material-symbols-outlined text-[14px] mr-1" data-icon="trending_up">trending_up</span>
+                        8.2%
+                    </div>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="text-4xl font-extrabold text-white tracking-tighter">3,105</span>
+<span class="text-[10px] text-[#5E3F3A] font-bold uppercase tracking-widest">Drafts</span>
+</div>
+</div>
+<!-- Metric 3 -->
+<div class="bg-surface-container-high kinetic-blur rounded-DEFAULT p-8 border border-outline-variant flex flex-col gap-4 relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full blur-3xl -mr-16 -mt-16 group-hover:bg-primary/10 transition-all"></div>
+<div class="flex justify-between items-start">
+<span class="text-[11px] uppercase tracking-[0.2em] font-bold text-on-surface-variant">Reply Rate</span>
+<div class="flex items-center text-primary text-xs font-bold bg-primary/10 px-2 py-1 rounded-full">
+<span class="material-symbols-outlined text-[14px] mr-1" data-icon="expand_less">expand_less</span>
+                        2.4%
+                    </div>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="text-4xl font-extrabold text-white tracking-tighter">18.2%</span>
+<span class="text-[10px] text-[#5E3F3A] font-bold uppercase tracking-widest">Engagement</span>
+</div>
+</div>
+</div>
+<!-- Visual Activity Feed -->
+<div class="bg-surface-container-high kinetic-blur rounded-DEFAULT border border-outline-variant p-10">
+<div class="flex justify-between items-center mb-10">
+<h2 class="font-headline font-bold text-2xl tracking-tight flex items-center gap-3">
+<span class="w-2 h-8 bg-primary rounded-full"></span>
+                    KINETIC ACTIVITY FEED
+                </h2>
+<div class="flex gap-2">
+<button class="px-4 py-2 rounded-full bg-surface-container-lowest text-[10px] font-bold uppercase tracking-widest text-[#A3A3A3] border border-outline-variant/30 hover:border-primary/50 transition-all">Live Feed</button>
+<button class="px-4 py-2 rounded-full bg-surface-container-lowest text-[10px] font-bold uppercase tracking-widest text-[#A3A3A3] border border-outline-variant/30 hover:border-primary/50 transition-all">Export logs</button>
+</div>
+</div>
+<div class="relative space-y-0">
+<!-- Vertical Timeline Line -->
+<div class="absolute left-[27px] top-4 bottom-4 w-px bg-gradient-to-b from-primary via-outline-variant to-transparent opacity-30"></div>
+<!-- Activity Item 1 -->
+<div class="relative pl-16 pb-12 last:pb-0 group">
+<div class="absolute left-0 top-0 w-14 h-14 flex items-center justify-center">
+<div class="w-3 h-3 bg-primary rounded-full shadow-[0_0_15px_rgba(244,26,26,0.8)] z-10"></div>
+</div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 p-6 bg-surface-container-lowest/40 rounded-2xl border border-transparent group-hover:border-outline-variant/50 transition-all duration-500">
+<div>
+<div class="flex items-center gap-3 mb-1">
+<span class="text-white font-bold tracking-tight">Scraped CEO of TechCorp</span>
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase tracking-tighter">Scraped</span>
+</div>
+<p class="text-on-surface-variant text-sm">Target acquisition successful. CRM profile generated for Marcus Aurelius.</p>
+</div>
+<div class="text-right">
+<span class="text-[10px] text-primary font-bold tracking-[0.1em] uppercase">14:22:05 PST</span>
+</div>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="relative pl-16 pb-12 last:pb-0 group">
+<div class="absolute left-0 top-0 w-14 h-14 flex items-center justify-center">
+<div class="w-3 h-3 bg-[#A3A3A3] rounded-full z-10 opacity-50"></div>
+</div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 p-6 bg-surface-container-lowest/40 rounded-2xl border border-transparent group-hover:border-outline-variant/50 transition-all duration-500">
+<div>
+<div class="flex items-center gap-3 mb-1">
+<span class="text-white font-bold tracking-tight">Drafted email to Marketing Lead</span>
+<span class="px-3 py-1 bg-white/5 text-[#A3A3A3] text-[10px] font-bold rounded-full uppercase tracking-tighter">Drafted</span>
+</div>
+<p class="text-on-surface-variant text-sm">Hyper-personalized template 'Q3 Outreach' applied to 24 candidates.</p>
+</div>
+<div class="text-right">
+<span class="text-[10px] text-primary font-bold tracking-[0.1em] uppercase">13:45:12 PST</span>
+</div>
+</div>
+</div>
+<!-- Activity Item 3 -->
+<div class="relative pl-16 pb-12 last:pb-0 group">
+<div class="absolute left-0 top-0 w-14 h-14 flex items-center justify-center">
+<div class="w-3 h-3 bg-white rounded-full shadow-[0_0_15px_rgba(255,255,255,0.2)] z-10"></div>
+</div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 p-6 bg-surface-container-lowest/40 rounded-2xl border border-transparent group-hover:border-outline-variant/50 transition-all duration-500">
+<div>
+<div class="flex items-center gap-3 mb-1">
+<span class="text-white font-bold tracking-tight">Campaign 'North Star' Deployment</span>
+<span class="px-3 py-1 border border-outline-variant text-white text-[10px] font-bold rounded-full uppercase tracking-tighter">Sent</span>
+</div>
+<p class="text-on-surface-variant text-sm">Wave 1 sequence dispatched to 150 high-intent domains.</p>
+</div>
+<div class="text-right">
+<span class="text-[10px] text-primary font-bold tracking-[0.1em] uppercase">12:01:44 PST</span>
+</div>
+</div>
+</div>
+<!-- Activity Item 4 -->
+<div class="relative pl-16 pb-12 last:pb-0 group">
+<div class="absolute left-0 top-0 w-14 h-14 flex items-center justify-center">
+<div class="w-3 h-3 bg-primary rounded-full shadow-[0_0_15px_rgba(244,26,26,0.8)] z-10"></div>
+</div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 p-6 bg-surface-container-lowest/40 rounded-2xl border border-transparent group-hover:border-outline-variant/50 transition-all duration-500">
+<div>
+<div class="flex items-center gap-3 mb-1">
+<span class="text-white font-bold tracking-tight">Domain Discovery Phase Complete</span>
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase tracking-tighter">Scraped</span>
+</div>
+<p class="text-on-surface-variant text-sm">Extracted 842 potential decision makers from LinkedIn Sales Nav.</p>
+</div>
+<div class="text-right">
+<span class="text-[10px] text-primary font-bold tracking-[0.1em] uppercase">10:30:00 PST</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Section -->
+<footer class="mt-20 py-8 border-t border-[#1E1E1E]/10 flex justify-between items-center px-4">
+<span class="font-['Inter'] text-[10px] tracking-[0.1em] uppercase font-medium text-[#5E3F3A]">© 2024 LEADEX KINETIC NOIR</span>
+<div class="flex gap-8">
+<a class="font-['Inter'] text-[10px] tracking-[0.1em] uppercase font-medium text-[#5E3F3A] hover:text-primary transition-colors" href="#">Status</a>
+<a class="font-['Inter'] text-[10px] tracking-[0.1em] uppercase font-medium text-[#5E3F3A] hover:text-primary transition-colors" href="#">API Docs</a>
+<a class="font-['Inter'] text-[10px] tracking-[0.1em] uppercase font-medium text-[#5E3F3A] hover:text-primary transition-colors" href="#">Privacy</a>
+</div>
+</footer>
+</main>
+<!-- Contextual FAB (Hidden on Dashboard based on Relevance Check, but logic provided in code) -->
+<!-- <button class="fixed bottom-8 right-8 w-14 h-14 bg-primary text-white rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(244,26,26,0.4)] hover:scale-105 transition-transform z-50">
+        <span class="material-symbols-outlined" data-icon="add">add</span>
+    </button> -->
+</body></html>

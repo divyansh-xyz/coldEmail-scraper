@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#c0000a",
+              "surface-tint": "#ffb4aa",
+              "surface-container-highest": "#353534",
+              "surface-bright": "#3a3939",
+              "secondary-fixed": "#ffdad5",
+              "on-secondary-container": "#ff9f93",
+              "surface-variant": "#353534",
+              "inverse-on-surface": "#313030",
+              "surface": "#131313",
+              "on-primary": "#690003",
+              "secondary-fixed-dim": "#ffb4ab",
+              "secondary": "#ffb4ab",
+              "on-secondary-fixed-variant": "#8e1312",
+              "error": "#ffb4ab",
+              "on-error": "#690005",
+              "outline": "#af8782",
+              "on-tertiary": "#003257",
+              "primary-container": "#ff5545",
+              "primary": "#ffb4aa",
+              "primary-fixed-dim": "#ffb4aa",
+              "on-error-container": "#ffdad6",
+              "surface-dim": "#131313",
+              "on-tertiary-fixed": "#001d35",
+              "on-secondary": "#690004",
+              "on-surface-variant": "#e9bcb6",
+              "tertiary-fixed": "#d1e4ff",
+              "tertiary-container": "#3395e9",
+              "surface-container-low": "#1c1b1b",
+              "on-background": "#e5e2e1",
+              "on-primary-fixed-variant": "#930005",
+              "tertiary-fixed-dim": "#9dcaff",
+              "primary-fixed": "#ffdad5",
+              "on-secondary-fixed": "#410002",
+              "on-tertiary-fixed-variant": "#00497b",
+              "secondary-container": "#911614",
+              "error-container": "#93000a",
+              "tertiary": "#9dcaff",
+              "outline-variant": "#5e3f3a",
+              "on-primary-fixed": "#410001",
+              "on-primary-container": "#5c0002",
+              "background": "#131313",
+              "surface-container-high": "#2a2a2a",
+              "inverse-surface": "#e5e2e1",
+              "surface-container-lowest": "#0e0e0e",
+              "on-surface": "#e5e2e1",
+              "surface-container": "#201f1f",
+              "on-tertiary-container": "#002b4c"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #050505;
+            color: #e5e2e1;
+            font-family: 'Inter', sans-serif;
+        }
+        .glass-card {
+            background: rgba(53, 53, 52, 0.4);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(94, 63, 58, 0.3);
+        }
+        .neon-glow:hover {
+            box-shadow: 0 0 15px rgba(244, 26, 26, 0.4);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-center items-center overflow-hidden">
+<!-- TopAppBar - Suppressed for Transactional Focus per Shell Logic -->
+<main class="relative z-10 w-full max-w-md px-6 py-12">
+<!-- Logo Anchor -->
+<div class="flex justify-center mb-8">
+<span class="text-3xl font-black tracking-tighter text-white uppercase font-headline">
+                Leadex
+            </span>
+</div>
+<!-- Auth Card -->
+<div class="glass-card rounded-DEFAULT p-10 flex flex-col gap-8 shadow-2xl relative overflow-hidden">
+<!-- Subtle Radial Gradient Background -->
+<div class="absolute -top-24 -right-24 w-48 h-48 bg-secondary-container opacity-10 blur-[80px] rounded-full"></div>
+<header class="text-center">
+<h1 class="text-3xl font-extrabold tracking-tighter text-on-surface mb-2 font-headline">
+                    Create your account
+                </h1>
+<p class="text-on-surface-variant text-sm font-body">
+                    Start scraping and enriching leads today.
+                </p>
+</header>
+<form class="flex flex-col gap-4">
+<div class="space-y-1">
+<label class="text-[0.65rem] uppercase tracking-[0.15em] font-bold text-outline-variant px-1 font-label">Full Name</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/30 rounded-lg px-4 py-3 text-on-surface placeholder:text-outline-variant focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none text-sm" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="text-[0.65rem] uppercase tracking-[0.15em] font-bold text-outline-variant px-1 font-label">Email</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/30 rounded-lg px-4 py-3 text-on-surface placeholder:text-outline-variant focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none text-sm" placeholder="operator@leadex.com" type="email"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="space-y-1">
+<label class="text-[0.65rem] uppercase tracking-[0.15em] font-bold text-outline-variant px-1 font-label">Password</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/30 rounded-lg px-4 py-3 text-on-surface placeholder:text-outline-variant focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none text-sm" placeholder="••••••••" type="password"/>
+</div>
+<div class="space-y-1">
+<label class="text-[0.65rem] uppercase tracking-[0.15em] font-bold text-outline-variant px-1 font-label">Repeat Password</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/30 rounded-lg px-4 py-3 text-on-surface placeholder:text-outline-variant focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none text-sm" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<div class="mt-4">
+<button class="w-full bg-primary-container text-white font-bold py-4 rounded-full neon-glow transition-all duration-300 transform active:scale-95 uppercase tracking-widest text-xs font-headline flex items-center justify-center gap-2" type="submit">
+<span>Create Account</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'wght' 700;">arrow_forward</span>
+</button>
+</div>
+</form>
+<footer class="text-center pt-2">
+<p class="text-xs font-body text-on-surface-variant tracking-wide">
+                    Already have an account? 
+                    <a class="text-primary font-bold hover:underline transition-all" href="#">Sign In</a>
+</p>
+</footer>
+</div>
+<!-- System Status Decorator -->
+<div class="mt-12 flex items-center justify-center gap-6 opacity-40">
+<div class="flex items-center gap-2">
+<div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
+<span class="text-[0.6rem] uppercase tracking-widest font-label font-bold">Node: Alpha-7</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
+<span class="text-[0.6rem] uppercase tracking-widest font-label font-bold">Encrypted P2P</span>
+</div>
+</div>
+</main>
+<!-- Global Footer - Fixed at Bottom -->
+<footer class="fixed bottom-0 w-full flex justify-between items-center px-12 py-8 bg-transparent">
+<div class="hidden">Leadex</div>
+<div class="text-[0.75rem] uppercase tracking-[0.1em] font-medium text-[#A3A3A3] font-['Inter']">
+            © 2024 Leadex Kinetic Noir
+        </div>
+<nav class="flex gap-6">
+<a class="text-[0.75rem] uppercase tracking-[0.1em] font-medium text-[#A3A3A3] font-['Inter'] hover:text-white transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="text-[0.75rem] uppercase tracking-[0.1em] font-medium text-[#A3A3A3] font-['Inter'] hover:text-white transition-all opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="text-[0.75rem] uppercase tracking-[0.1em] font-medium text-[#A3A3A3] font-['Inter'] hover:text-white transition-all opacity-80 hover:opacity-100" href="#">Support</a>
+</nav>
+</footer>
+<!-- Aesthetic Void Background Element -->
+<div class="fixed inset-0 pointer-events-none -z-10">
+<div class="absolute bottom-0 left-0 w-full h-[512px] bg-gradient-to-t from-surface-container-lowest to-transparent opacity-50"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary opacity-[0.03] blur-[150px] rounded-full"></div>
+</div>
+</body></html>
